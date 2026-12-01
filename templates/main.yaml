@@ -20,7 +20,7 @@ Metadata:
 Mappings:
   Solution:
     Constants:
-      Version: 'v0.14'
+      Version: 'v0.15'
 
 Rules:
   OnlyUsEast1:
