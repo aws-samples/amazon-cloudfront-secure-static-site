@@ -1,7 +1,7 @@
 # Amazon CloudFront Secure Static Website
 
 > [!NOTE]
-> **Looking for a simple, managed static hosting solution?** Consider using AWS Amplify to deploy and manage your static site. [Learn more about AWS Amplify](https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html).
+> Looking for a simple, managed static hosting solution? Consider using AWS Amplify to deploy and manage your static site. [Learn more about AWS Amplify](https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html).
 
 Use this solution to create a secure static website for your registered domain name. With this solution, your website:
 
